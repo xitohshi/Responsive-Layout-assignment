@@ -1,0 +1,130 @@
+*{
+    box-sizing: border-box;
+}
+    /*TR BL*/
+body{
+    font-family: sans-serif;
+    background-color: #ffffff;
+    margin: auto;
+}
+
+header{
+    padding: 1rem;
+    background-color: #120323;
+    color: #97bf04;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    margin-left: 1rem;
+}
+
+#container{
+    margin: 1rem 0;
+    display: flex;
+    align-items: flex-start;
+}
+
+figure{
+    display: flex;
+    align-items: flex-start;
+    margin: 0 auto;
+}
+
+#container img{
+    border: solid 5px #d9043d;
+    max-width: 35%;
+    height: auto;
+    display: block;
+    margin: 1.5rem 1rem 0 2.5rem;
+}
+
+aside{
+    background-color: #97bf04;
+    max-width: 23%;
+    padding: 0.5rem;
+    margin: 1rem 0 0rem 2rem;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    padding: 2rem;
+    background-color: #d9043d;
+    color: #ffffff;
+    text-align: center;
+}
+
+@media only screen and (max-width:1000px){
+    
+    #container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #container figcaption{
+        margin: 0 4rem 0 0rem;
+    }
+
+    #container img{
+        max-width: 30%;
+        height: auto;
+        margin: 1.5rem 1rem 1rem 2rem;
+    }
+
+    aside{
+        margin: 1rem 0 auto;
+        max-width: 100%;
+    }
+
+    footer{
+        text-align: center;
+    }
+}
+
+@media only screen and (max-width:768px){
+
+    header{
+        padding: 1rem;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #container figure{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 0 1rem;
+    }
+
+    #container img{
+        width: 95%;
+        max-width: none;
+        height: auto;
+        margin: 1rem 0 0 0;
+    }
+
+    #container figcaption{
+        margin: 0 1.5rem;
+    }
+
+    aside{
+        margin: 0 auto;
+    }
+
+    footer{
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin-top: 1rem;
+        padding: 2rem;
+    }
+
+}
